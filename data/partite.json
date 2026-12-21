@@ -1,111 +1,6 @@
 {
- "aggiornato": "2026-12-20T20:24:54.698722+00:00",
+ "aggiornato": "2026-12-21T23:24:55.195280+00:00",
  "partite": [
-  {
-   "id": 558484,
-   "data": "2026-12-20",
-   "ora": "11:30",
-   "giornata": 16,
-   "casa": "Fiorentina",
-   "trasferta": "Bologna",
-   "lh": 1.477,
-   "la": 1.571,
-   "rho": 0.05,
-   "statCasa": {
-    "gf": 1.31,
-    "gs": 2.12,
-    "forma": "LWLLD"
-   },
-   "statTrasf": {
-    "gf": 1.38,
-    "gs": 1.12,
-    "forma": "LWDDW"
-   }
-  },
-  {
-   "id": 558487,
-   "data": "2026-12-20",
-   "ora": "14:00",
-   "giornata": 16,
-   "casa": "Torino",
-   "trasferta": "Cagliari",
-   "lh": 1.833,
-   "la": 1.171,
-   "rho": 0.05,
-   "statCasa": {
-    "gf": 1.38,
-    "gs": 1.56,
-    "forma": "DDLLD"
-   },
-   "statTrasf": {
-    "gf": 0.69,
-    "gs": 1.38,
-    "forma": "DLLLW"
-   }
-  },
-  {
-   "id": 558488,
-   "data": "2026-12-20",
-   "ora": "14:00",
-   "giornata": 16,
-   "casa": "Venezia",
-   "trasferta": "Monza",
-   "lh": 1.44,
-   "la": 1.599,
-   "rho": 0.05,
-   "statCasa": {
-    "gf": 0.69,
-    "gs": 1.75,
-    "forma": "DWDLW"
-   },
-   "statTrasf": {
-    "gf": 1.62,
-    "gs": 1.94,
-    "forma": "WWLWL"
-   }
-  },
-  {
-   "id": 558485,
-   "data": "2026-12-20",
-   "ora": "17:00",
-   "giornata": 16,
-   "casa": "Genoa",
-   "trasferta": "Udinese",
-   "lh": 1.888,
-   "la": 1.168,
-   "rho": 0.05,
-   "statCasa": {
-    "gf": 0.94,
-    "gs": 1.69,
-    "forma": "LDLWL"
-   },
-   "statTrasf": {
-    "gf": 1.12,
-    "gs": 2.06,
-    "forma": "LLWDL"
-   }
-  },
-  {
-   "id": 558483,
-   "data": "2026-12-20",
-   "ora": "19:45",
-   "giornata": 16,
-   "casa": "Atalanta",
-   "trasferta": "Napoli",
-   "lh": 1.675,
-   "la": 1.385,
-   "rho": 0.05,
-   "statCasa": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
-   },
-   "statTrasf": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
-   }
-  },
   {
    "id": 558473,
    "data": "2027-01-02",
@@ -113,18 +8,18 @@
    "giornata": 17,
    "casa": "Cagliari",
    "trasferta": "Genoa",
-   "lh": 1.582,
-   "la": 1.373,
+   "lh": 1.597,
+   "la": 1.333,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.69,
     "gs": 1.38,
-    "forma": "DLLLW"
+    "forma": "LDLLL"
    },
    "statTrasf": {
     "gf": 0.94,
     "gs": 1.69,
-    "forma": "LDLWL"
+    "forma": "LLDLW"
    }
   },
   {
@@ -134,18 +29,18 @@
    "giornata": 17,
    "casa": "Torino",
    "trasferta": "Venezia",
-   "lh": 1.953,
-   "la": 1.073,
+   "lh": 1.951,
+   "la": 1.059,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
     "gs": 1.56,
-    "forma": "DDLLD"
+    "forma": "WDDLL"
    },
    "statTrasf": {
     "gf": 0.69,
     "gs": 1.75,
-    "forma": "DWDLW"
+    "forma": "LDWDL"
    }
   },
   {
@@ -155,13 +50,13 @@
    "giornata": 17,
    "casa": "Fiorentina",
    "trasferta": "Lazio",
-   "lh": 1.06,
-   "la": 2.116,
+   "lh": 0.979,
+   "la": 2.202,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.31,
     "gs": 2.12,
-    "forma": "LWLLD"
+    "forma": "LLWLL"
    },
    "statTrasf": {
     "gf": 2.5,
@@ -176,8 +71,8 @@
    "giornata": 17,
    "casa": "Roma",
    "trasferta": "Frosinone",
-   "lh": 2.661,
-   "la": 0.719,
+   "lh": 2.629,
+   "la": 0.734,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.56,
@@ -197,13 +92,13 @@
    "giornata": 17,
    "casa": "Monza",
    "trasferta": "Milan",
-   "lh": 1.402,
-   "la": 1.717,
+   "lh": 1.403,
+   "la": 1.707,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
     "gs": 1.94,
-    "forma": "WWLWL"
+    "forma": "WWWLW"
    },
    "statTrasf": {
     "gf": 2.0,
@@ -218,8 +113,8 @@
    "giornata": 17,
    "casa": "Inter",
    "trasferta": "Sassuolo",
-   "lh": 2.983,
-   "la": 0.43,
+   "lh": 2.943,
+   "la": 0.449,
    "rho": 0.05,
    "statCasa": {
     "gf": 3.0,
@@ -239,18 +134,18 @@
    "giornata": 17,
    "casa": "Udinese",
    "trasferta": "Atalanta",
-   "lh": 1.362,
-   "la": 1.79,
+   "lh": 1.43,
+   "la": 1.715,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.12,
     "gs": 2.06,
-    "forma": "LLWDL"
+    "forma": "WLLWD"
    },
    "statTrasf": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
+    "gf": 1.88,
+    "gs": 1.81,
+    "forma": "DWDWD"
    }
   },
   {
@@ -260,8 +155,8 @@
    "giornata": 17,
    "casa": "Como",
    "trasferta": "Lecce",
-   "lh": 2.29,
-   "la": 0.782,
+   "lh": 2.264,
+   "la": 0.792,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
@@ -281,8 +176,8 @@
    "giornata": 17,
    "casa": "Parma",
    "trasferta": "Napoli",
-   "lh": 1.308,
-   "la": 1.655,
+   "lh": 1.287,
+   "la": 1.672,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.75,
@@ -290,9 +185,9 @@
     "forma": "LWLLL"
    },
    "statTrasf": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
+    "gf": 1.38,
+    "gs": 1.12,
+    "forma": "DDLDW"
    }
   },
   {
@@ -302,13 +197,13 @@
    "giornata": 17,
    "casa": "Bologna",
    "trasferta": "Juventus",
-   "lh": 1.565,
-   "la": 1.441,
+   "lh": 1.602,
+   "la": 1.402,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
     "gs": 1.12,
-    "forma": "LWDDW"
+    "forma": "WLWDD"
    },
    "statTrasf": {
     "gf": 1.69,
@@ -323,18 +218,18 @@
    "giornata": 18,
    "casa": "Genoa",
    "trasferta": "Monza",
-   "lh": 1.626,
-   "la": 1.451,
+   "lh": 1.507,
+   "la": 1.553,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.94,
     "gs": 1.69,
-    "forma": "LDLWL"
+    "forma": "LLDLW"
    },
    "statTrasf": {
     "gf": 1.62,
     "gs": 1.94,
-    "forma": "WWLWL"
+    "forma": "WWWLW"
    }
   },
   {
@@ -344,13 +239,13 @@
    "giornata": 18,
    "casa": "Venezia",
    "trasferta": "Roma",
-   "lh": 1.028,
-   "la": 2.044,
+   "lh": 0.987,
+   "la": 2.079,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.69,
     "gs": 1.75,
-    "forma": "DWDLW"
+    "forma": "LDWDL"
    },
    "statTrasf": {
     "gf": 2.56,
@@ -365,8 +260,8 @@
    "giornata": 18,
    "casa": "Milan",
    "trasferta": "Fiorentina",
-   "lh": 2.372,
-   "la": 0.789,
+   "lh": 2.427,
+   "la": 0.737,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.0,
@@ -376,7 +271,7 @@
    "statTrasf": {
     "gf": 1.31,
     "gs": 2.12,
-    "forma": "LWLLD"
+    "forma": "LLWLL"
    }
   },
   {
@@ -386,8 +281,8 @@
    "giornata": 18,
    "casa": "Juventus",
    "trasferta": "Torino",
-   "lh": 1.998,
-   "la": 1.085,
+   "lh": 1.952,
+   "la": 1.106,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.69,
@@ -397,7 +292,7 @@
    "statTrasf": {
     "gf": 1.38,
     "gs": 1.56,
-    "forma": "DDLLD"
+    "forma": "WDDLL"
    }
   },
   {
@@ -407,8 +302,8 @@
    "giornata": 18,
    "casa": "Frosinone",
    "trasferta": "Bologna",
-   "lh": 1.792,
-   "la": 1.378,
+   "lh": 1.713,
+   "la": 1.456,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.31,
@@ -418,7 +313,7 @@
    "statTrasf": {
     "gf": 1.38,
     "gs": 1.12,
-    "forma": "LWDDW"
+    "forma": "WLWDD"
    }
   },
   {
@@ -428,8 +323,8 @@
    "giornata": 18,
    "casa": "Lecce",
    "trasferta": "Parma",
-   "lh": 1.672,
-   "la": 1.334,
+   "lh": 1.655,
+   "la": 1.336,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.94,
@@ -449,13 +344,13 @@
    "giornata": 18,
    "casa": "Atalanta",
    "trasferta": "Como",
-   "lh": 1.507,
-   "la": 1.565,
+   "lh": 1.481,
+   "la": 1.587,
    "rho": 0.05,
    "statCasa": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
+    "gf": 1.88,
+    "gs": 1.81,
+    "forma": "DWDWD"
    },
    "statTrasf": {
     "gf": 1.62,
@@ -470,8 +365,8 @@
    "giornata": 18,
    "casa": "Lazio",
    "trasferta": "Inter",
-   "lh": 2.176,
-   "la": 1.143,
+   "lh": 2.15,
+   "la": 1.153,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.5,
@@ -491,8 +386,8 @@
    "giornata": 18,
    "casa": "Sassuolo",
    "trasferta": "Udinese",
-   "lh": 1.982,
-   "la": 1.165,
+   "lh": 1.871,
+   "la": 1.252,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
@@ -502,7 +397,7 @@
    "statTrasf": {
     "gf": 1.12,
     "gs": 2.06,
-    "forma": "LLWDL"
+    "forma": "WLLWD"
    }
   },
   {
@@ -512,18 +407,18 @@
    "giornata": 18,
    "casa": "Napoli",
    "trasferta": "Cagliari",
-   "lh": 1.851,
-   "la": 1.104,
+   "lh": 1.848,
+   "la": 1.094,
    "rho": 0.05,
    "statCasa": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
+    "gf": 1.38,
+    "gs": 1.12,
+    "forma": "DDLDW"
    },
    "statTrasf": {
     "gf": 0.69,
     "gs": 1.38,
-    "forma": "DLLLW"
+    "forma": "LDLLL"
    }
   },
   {
@@ -533,13 +428,13 @@
    "giornata": 19,
    "casa": "Monza",
    "trasferta": "Frosinone",
-   "lh": 1.875,
-   "la": 1.439,
+   "lh": 1.882,
+   "la": 1.424,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
     "gs": 1.94,
-    "forma": "WWLWL"
+    "forma": "WWWLW"
    },
    "statTrasf": {
     "gf": 2.31,
@@ -554,8 +449,8 @@
    "giornata": 19,
    "casa": "Roma",
    "trasferta": "Milan",
-   "lh": 1.914,
-   "la": 1.22,
+   "lh": 1.891,
+   "la": 1.228,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.56,
@@ -575,18 +470,18 @@
    "giornata": 19,
    "casa": "Bologna",
    "trasferta": "Genoa",
-   "lh": 1.87,
-   "la": 1.134,
+   "lh": 1.973,
+   "la": 1.033,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
     "gs": 1.12,
-    "forma": "LWDDW"
+    "forma": "WLWDD"
    },
    "statTrasf": {
     "gf": 0.94,
     "gs": 1.69,
-    "forma": "LDLWL"
+    "forma": "LLDLW"
    }
   },
   {
@@ -596,8 +491,8 @@
    "giornata": 19,
    "casa": "Como",
    "trasferta": "Lazio",
-   "lh": 1.567,
-   "la": 1.487,
+   "lh": 1.545,
+   "la": 1.495,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
@@ -617,13 +512,13 @@
    "giornata": 19,
    "casa": "Fiorentina",
    "trasferta": "Lecce",
-   "lh": 1.947,
-   "la": 1.155,
+   "lh": 1.889,
+   "la": 1.205,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.31,
     "gs": 2.12,
-    "forma": "LWLLD"
+    "forma": "LLWLL"
    },
    "statTrasf": {
     "gf": 0.94,
@@ -639,7 +534,7 @@
    "casa": "Parma",
    "trasferta": "Venezia",
    "lh": 1.628,
-   "la": 1.328,
+   "la": 1.317,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.75,
@@ -649,7 +544,7 @@
    "statTrasf": {
     "gf": 0.69,
     "gs": 1.75,
-    "forma": "DWDLW"
+    "forma": "LDWDL"
    }
   },
   {
@@ -659,18 +554,18 @@
    "giornata": 19,
    "casa": "Torino",
    "trasferta": "Atalanta",
-   "lh": 1.723,
-   "la": 1.42,
+   "lh": 1.721,
+   "la": 1.409,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
     "gs": 1.56,
-    "forma": "DDLLD"
+    "forma": "WDDLL"
    },
    "statTrasf": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
+    "gf": 1.88,
+    "gs": 1.81,
+    "forma": "DWDWD"
    }
   },
   {
@@ -680,8 +575,8 @@
    "giornata": 19,
    "casa": "Inter",
    "trasferta": "Juventus",
-   "lh": 2.091,
-   "la": 1.144,
+   "lh": 2.063,
+   "la": 1.155,
    "rho": 0.05,
    "statCasa": {
     "gf": 3.0,
@@ -701,13 +596,13 @@
    "giornata": 19,
    "casa": "Cagliari",
    "trasferta": "Sassuolo",
-   "lh": 1.672,
-   "la": 1.353,
+   "lh": 1.633,
+   "la": 1.367,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.69,
     "gs": 1.38,
-    "forma": "DLLLW"
+    "forma": "LDLLL"
    },
    "statTrasf": {
     "gf": 1.38,
@@ -722,18 +617,18 @@
    "giornata": 19,
    "casa": "Udinese",
    "trasferta": "Napoli",
-   "lh": 1.302,
-   "la": 1.716,
+   "lh": 1.335,
+   "la": 1.677,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.12,
     "gs": 2.06,
-    "forma": "LLWDL"
+    "forma": "WLLWD"
    },
    "statTrasf": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
+    "gf": 1.38,
+    "gs": 1.12,
+    "forma": "DDLDW"
    }
   },
   {
@@ -743,8 +638,8 @@
    "giornata": 20,
    "casa": "Parma",
    "trasferta": "Inter",
-   "lh": 1.001,
-   "la": 2.191,
+   "lh": 0.98,
+   "la": 2.199,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.75,
@@ -764,13 +659,13 @@
    "giornata": 20,
    "casa": "Atalanta",
    "trasferta": "Roma",
-   "lh": 1.414,
-   "la": 1.788,
+   "lh": 1.376,
+   "la": 1.826,
    "rho": 0.05,
    "statCasa": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
+    "gf": 1.88,
+    "gs": 1.81,
+    "forma": "DWDWD"
    },
    "statTrasf": {
     "gf": 2.56,
@@ -785,13 +680,13 @@
    "giornata": 20,
    "casa": "Cagliari",
    "trasferta": "Como",
-   "lh": 1.262,
-   "la": 1.687,
+   "lh": 1.241,
+   "la": 1.689,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.69,
     "gs": 1.38,
-    "forma": "DLLLW"
+    "forma": "LDLLL"
    },
    "statTrasf": {
     "gf": 1.62,
@@ -806,8 +701,8 @@
    "giornata": 20,
    "casa": "Lazio",
    "trasferta": "Bologna",
-   "lh": 2.143,
-   "la": 0.954,
+   "lh": 2.084,
+   "la": 1.004,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.5,
@@ -817,7 +712,7 @@
    "statTrasf": {
     "gf": 1.38,
     "gs": 1.12,
-    "forma": "LWDDW"
+    "forma": "WLWDD"
    }
   },
   {
@@ -827,18 +722,18 @@
    "giornata": 20,
    "casa": "Napoli",
    "trasferta": "Fiorentina",
-   "lh": 1.997,
-   "la": 1.061,
+   "lh": 2.06,
+   "la": 1.008,
    "rho": 0.05,
    "statCasa": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
+    "gf": 1.38,
+    "gs": 1.12,
+    "forma": "DDLDW"
    },
    "statTrasf": {
     "gf": 1.31,
     "gs": 2.12,
-    "forma": "LWLLD"
+    "forma": "LLWLL"
    }
   },
   {
@@ -848,8 +743,8 @@
    "giornata": 20,
    "casa": "Lecce",
    "trasferta": "Udinese",
-   "lh": 1.737,
-   "la": 1.333,
+   "lh": 1.651,
+   "la": 1.4,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.94,
@@ -859,7 +754,7 @@
    "statTrasf": {
     "gf": 1.12,
     "gs": 2.06,
-    "forma": "LLWDL"
+    "forma": "WLLWD"
    }
   },
   {
@@ -869,8 +764,8 @@
    "giornata": 20,
    "casa": "Sassuolo",
    "trasferta": "Monza",
-   "lh": 1.655,
-   "la": 1.52,
+   "lh": 1.603,
+   "la": 1.561,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
@@ -880,7 +775,7 @@
    "statTrasf": {
     "gf": 1.62,
     "gs": 1.94,
-    "forma": "WWLWL"
+    "forma": "WWWLW"
    }
   },
   {
@@ -890,8 +785,8 @@
    "giornata": 20,
    "casa": "Milan",
    "trasferta": "Torino",
-   "lh": 2.126,
-   "la": 0.981,
+   "lh": 2.078,
+   "la": 1.003,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.0,
@@ -901,7 +796,7 @@
    "statTrasf": {
     "gf": 1.38,
     "gs": 1.56,
-    "forma": "DDLLD"
+    "forma": "WDDLL"
    }
   },
   {
@@ -911,8 +806,8 @@
    "giornata": 20,
    "casa": "Juventus",
    "trasferta": "Genoa",
-   "lh": 2.06,
-   "la": 0.993,
+   "lh": 2.099,
+   "la": 0.94,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.69,
@@ -922,7 +817,7 @@
    "statTrasf": {
     "gf": 0.94,
     "gs": 1.69,
-    "forma": "LDLWL"
+    "forma": "LLDLW"
    }
   },
   {
@@ -932,13 +827,13 @@
    "giornata": 20,
    "casa": "Venezia",
    "trasferta": "Frosinone",
-   "lh": 1.38,
-   "la": 1.757,
+   "lh": 1.335,
+   "la": 1.795,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.69,
     "gs": 1.75,
-    "forma": "DWDLW"
+    "forma": "LDWDL"
    },
    "statTrasf": {
     "gf": 2.31,
@@ -953,18 +848,18 @@
    "giornata": 21,
    "casa": "Bologna",
    "trasferta": "Atalanta",
-   "lh": 1.785,
-   "la": 1.297,
+   "lh": 1.859,
+   "la": 1.236,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
     "gs": 1.12,
-    "forma": "LWDDW"
+    "forma": "WLWDD"
    },
    "statTrasf": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
+    "gf": 1.88,
+    "gs": 1.81,
+    "forma": "DWDWD"
    }
   },
   {
@@ -974,8 +869,8 @@
    "giornata": 21,
    "casa": "Lecce",
    "trasferta": "Torino",
-   "lh": 1.43,
-   "la": 1.631,
+   "lh": 1.403,
+   "la": 1.635,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.94,
@@ -985,7 +880,7 @@
    "statTrasf": {
     "gf": 1.38,
     "gs": 1.56,
-    "forma": "DDLLD"
+    "forma": "WDDLL"
    }
   },
   {
@@ -995,13 +890,13 @@
    "giornata": 21,
    "casa": "Genoa",
    "trasferta": "Parma",
-   "lh": 1.799,
-   "la": 1.195,
+   "lh": 1.711,
+   "la": 1.259,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.94,
     "gs": 1.69,
-    "forma": "LDLWL"
+    "forma": "LLDLW"
    },
    "statTrasf": {
     "gf": 0.75,
@@ -1016,8 +911,8 @@
    "giornata": 21,
    "casa": "Inter",
    "trasferta": "Venezia",
-   "lh": 2.746,
-   "la": 0.498,
+   "lh": 2.756,
+   "la": 0.48,
    "rho": 0.05,
    "statCasa": {
     "gf": 3.0,
@@ -1027,7 +922,7 @@
    "statTrasf": {
     "gf": 0.69,
     "gs": 1.75,
-    "forma": "DWDLW"
+    "forma": "LDWDL"
    }
   },
   {
@@ -1037,8 +932,8 @@
    "giornata": 21,
    "casa": "Roma",
    "trasferta": "Udinese",
-   "lh": 2.848,
-   "la": 0.416,
+   "lh": 2.712,
+   "la": 0.516,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.56,
@@ -1048,7 +943,7 @@
    "statTrasf": {
     "gf": 1.12,
     "gs": 2.06,
-    "forma": "LLWDL"
+    "forma": "WLLWD"
    }
   },
   {
@@ -1058,13 +953,13 @@
    "giornata": 21,
    "casa": "Fiorentina",
    "trasferta": "Sassuolo",
-   "lh": 1.861,
-   "la": 1.302,
+   "lh": 1.798,
+   "la": 1.357,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.31,
     "gs": 2.12,
-    "forma": "LWLLD"
+    "forma": "LLWLL"
    },
    "statTrasf": {
     "gf": 1.38,
@@ -1079,8 +974,8 @@
    "giornata": 21,
    "casa": "Como",
    "trasferta": "Napoli",
-   "lh": 1.77,
-   "la": 1.201,
+   "lh": 1.76,
+   "la": 1.205,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
@@ -1088,9 +983,9 @@
     "forma": "DWLWW"
    },
    "statTrasf": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
+    "gf": 1.38,
+    "gs": 1.12,
+    "forma": "DDLDW"
    }
   },
   {
@@ -1100,8 +995,8 @@
    "giornata": 21,
    "casa": "Frosinone",
    "trasferta": "Milan",
-   "lh": 1.525,
-   "la": 1.709,
+   "lh": 1.5,
+   "la": 1.721,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.31,
@@ -1121,8 +1016,8 @@
    "giornata": 21,
    "casa": "Juventus",
    "trasferta": "Cagliari",
-   "lh": 2.022,
-   "la": 0.988,
+   "lh": 1.993,
+   "la": 0.993,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.69,
@@ -1132,7 +1027,7 @@
    "statTrasf": {
     "gf": 0.69,
     "gs": 1.38,
-    "forma": "DLLLW"
+    "forma": "LDLLL"
    }
   },
   {
@@ -1142,13 +1037,13 @@
    "giornata": 21,
    "casa": "Monza",
    "trasferta": "Lazio",
-   "lh": 1.224,
-   "la": 1.958,
+   "lh": 1.223,
+   "la": 1.949,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
     "gs": 1.94,
-    "forma": "WWLWL"
+    "forma": "WWWLW"
    },
    "statTrasf": {
     "gf": 2.5,
@@ -1163,8 +1058,8 @@
    "giornata": 22,
    "casa": "Milan",
    "trasferta": "Juventus",
-   "lh": 1.824,
-   "la": 1.237,
+   "lh": 1.806,
+   "la": 1.241,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.0,
@@ -1185,12 +1080,12 @@
    "casa": "Monza",
    "trasferta": "Roma",
    "lh": 1.294,
-   "la": 1.897,
+   "la": 1.888,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.62,
     "gs": 1.94,
-    "forma": "WWLWL"
+    "forma": "WWWLW"
    },
    "statTrasf": {
     "gf": 2.56,
@@ -1205,13 +1100,13 @@
    "giornata": 22,
    "casa": "Torino",
    "trasferta": "Frosinone",
-   "lh": 1.834,
-   "la": 1.414,
+   "lh": 1.807,
+   "la": 1.415,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
     "gs": 1.56,
-    "forma": "DDLLD"
+    "forma": "WDDLL"
    },
    "statTrasf": {
     "gf": 2.31,
@@ -1226,18 +1121,18 @@
    "giornata": 22,
    "casa": "Udinese",
    "trasferta": "Bologna",
-   "lh": 1.33,
-   "la": 1.703,
+   "lh": 1.322,
+   "la": 1.708,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.12,
     "gs": 2.06,
-    "forma": "LLWDL"
+    "forma": "WLLWD"
    },
    "statTrasf": {
     "gf": 1.38,
     "gs": 1.12,
-    "forma": "LWDDW"
+    "forma": "WLWDD"
    }
   },
   {
@@ -1247,8 +1142,8 @@
    "giornata": 22,
    "casa": "Sassuolo",
    "trasferta": "Como",
-   "lh": 1.26,
-   "la": 1.806,
+   "lh": 1.239,
+   "la": 1.813,
    "rho": 0.05,
    "statCasa": {
     "gf": 1.38,
@@ -1268,13 +1163,13 @@
    "giornata": 22,
    "casa": "Genoa",
    "trasferta": "Lecce",
-   "lh": 1.859,
-   "la": 1.173,
+   "lh": 1.759,
+   "la": 1.246,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.94,
     "gs": 1.69,
-    "forma": "LDLWL"
+    "forma": "LLDLW"
    },
    "statTrasf": {
     "gf": 0.94,
@@ -1289,13 +1184,13 @@
    "giornata": 22,
    "casa": "Cagliari",
    "trasferta": "Parma",
-   "lh": 1.692,
-   "la": 1.256,
+   "lh": 1.656,
+   "la": 1.27,
    "rho": 0.05,
    "statCasa": {
     "gf": 0.69,
     "gs": 1.38,
-    "forma": "DLLLW"
+    "forma": "LDLLL"
    },
    "statTrasf": {
     "gf": 0.75,
@@ -1310,18 +1205,18 @@
    "giornata": 22,
    "casa": "Atalanta",
    "trasferta": "Fiorentina",
-   "lh": 2.171,
-   "la": 1.03,
+   "lh": 2.228,
+   "la": 0.987,
    "rho": 0.05,
    "statCasa": {
-    "gf": 1.75,
-    "gs": 1.75,
-    "forma": "WDWDW"
+    "gf": 1.88,
+    "gs": 1.81,
+    "forma": "DWDWD"
    },
    "statTrasf": {
     "gf": 1.31,
     "gs": 2.12,
-    "forma": "LWLLD"
+    "forma": "LLWLL"
    }
   },
   {
@@ -1331,8 +1226,8 @@
    "giornata": 22,
    "casa": "Lazio",
    "trasferta": "Venezia",
-   "lh": 2.579,
-   "la": 0.563,
+   "lh": 2.591,
+   "la": 0.544,
    "rho": 0.05,
    "statCasa": {
     "gf": 2.5,
@@ -1342,7 +1237,7 @@
    "statTrasf": {
     "gf": 0.69,
     "gs": 1.75,
-    "forma": "DWDLW"
+    "forma": "LDWDL"
    }
   },
   {
@@ -1352,13 +1247,13 @@
    "giornata": 22,
    "casa": "Napoli",
    "trasferta": "Inter",
-   "lh": 1.544,
-   "la": 1.599,
+   "lh": 1.535,
+   "la": 1.608,
    "rho": 0.05,
    "statCasa": {
-    "gf": 1.31,
-    "gs": 1.0,
-    "forma": "DLDWD"
+    "gf": 1.38,
+    "gs": 1.12,
+    "forma": "DDLDW"
    },
    "statTrasf": {
     "gf": 3.0,
